@@ -132,9 +132,11 @@ echo "[$(date '+%Y-%m-%d %H:%M:%S')] Live hosts     : $(wc -l < "$LIVE")" | tee 
 ## Screenshot Terminal
 
 ### Eksekusi Script
+<img width="926" height="1048" alt="Screenshot_2026-12-08_19_43_19" src="https://github.com/user-attachments/assets/59b1bde9-1735-428a-a062-1fdf1952dddb" />
 
 
 ### Hasil live.txt
+<img width="926" height="1048" alt="Screenshot_2026-12-08_19_53_16" src="https://github.com/user-attachments/assets/2edc2280-f5a3-4bfb-afd8-f008e938d24d" />
 
 
 
